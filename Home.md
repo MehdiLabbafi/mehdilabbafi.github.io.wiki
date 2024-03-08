@@ -70,11 +70,11 @@ To run the program, simply save the code in a file and execute it.
 ## Summary
 
 With this short tutorial, you have become familiar with the main steps of writing small programs. By modifying and expanding these concepts, you can write larger and more complex programs...
-```
 
 Using this Markdown template, you can create a simple and visually appealing GitHub wiki page for your programming tutorial. You can insert your own code and explanations in the respective sections inside code blocks (such as ` ```python `) and regular text.
 
 Please note that this is just a basic example, and you can customize it to fit your specific needs using Markdown syntax and other formatting options.
+
 
 
 ***
