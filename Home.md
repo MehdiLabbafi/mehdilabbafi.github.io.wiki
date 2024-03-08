@@ -79,6 +79,8 @@ Please note that this is just a basic example, and you can customize it to fit y
 
 ***
 
-## License
+### Contributions & Credits?
+
+To see my credits & contributions, please visit [here](https://github.com/MehdiLabbafi).
 
 This project is licensed under the MIT License - see the [LICENSE](https://github.com/MehdiLabbafi/mehdilabbafi.github.io/blob/main/LICENSE) file for details.
