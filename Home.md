@@ -75,3 +75,10 @@ With this short tutorial, you have become familiar with the main steps of writin
 Using this Markdown template, you can create a simple and visually appealing GitHub wiki page for your programming tutorial. You can insert your own code and explanations in the respective sections inside code blocks (such as ` ```python `) and regular text.
 
 Please note that this is just a basic example, and you can customize it to fit your specific needs using Markdown syntax and other formatting options.
+
+
+***
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/MehdiLabbafi/mehdilabbafi.github.io/blob/main/LICENSE) file for details.
