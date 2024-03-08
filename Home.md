@@ -79,6 +79,13 @@ Please note that this is just a basic example, and you can customize it to fit y
 
 ***
 
+### Installation
+Simply visit, [click here](https://mehdilabbafi.github.io/index.html).
+
+
+***
+
+
 ### Contributions & Credits?
 
 To see my credits & contributions, please visit [here](https://github.com/MehdiLabbafi).
