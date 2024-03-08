@@ -36,3 +36,42 @@ In conclusion, programming is not merely a technical skill but a catalyst for in
 <p align="center"><b>Written by <a href="https://mehdilabbafi.github.io/index.html" target="_blank">Mehdi Labafi</a></b></p>
 
 
+***
+
+
+<div align="center">
+  <h1>Short Programming Tutorial</h1>
+  <p>In this short tutorial, we will briefly explain the process of writing small programs.</p>
+</div>
+
+
+## Step 1: Variable Definition
+
+The first step in any programming is defining variables. Variables are used to store data. For example:
+
+```python
+name = "John"
+age = 25
+```
+
+## Step 2: Writing Code
+
+Now that we have defined variables, we can move on to writing code. For example:
+
+```python
+print("Hello, my name is " + name + ".")
+print("I am " + str(age) + " years old.")
+```
+
+## Step 3: Running the Program
+
+To run the program, simply save the code in a file and execute it.
+
+## Summary
+
+With this short tutorial, you have become familiar with the main steps of writing small programs. By modifying and expanding these concepts, you can write larger and more complex programs.
+```
+
+Using this Markdown template, you can create a simple and visually appealing GitHub wiki page for your programming tutorial. You can insert your own code and explanations in the respective sections inside code blocks (such as ` ```python `) and regular text.
+
+Please note that this is just a basic example, and you can customize it to fit your specific needs using Markdown syntax and other formatting options.
